@@ -1,6 +1,6 @@
 PORTNAME=	gitea
 DISTVERSIONPREFIX=	v
-DISTVERSION=	1.26.1 #1.19.2
+DISTVERSION=	28.4.0 #1.26.4 #1.19.2
 CATEGORIES=	www
 MASTER_SITES+=	https://github.com/go-gitea/gitea/releases/download/${DISTVERSIONPREFIX}${DISTVERSION}/
 MASTER_SITES+=	https://dl.gitea.io/gitea/${DISTVERSION}/

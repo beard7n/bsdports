@@ -2,7 +2,7 @@
 # $FreeBSD: head/www/nginx/Makefile 403524 2015-12-11 13:01:22Z osa $
 
 PORTNAME=	nginx
-PORTVERSION=	1.26.3
+PORTVERSION=	1.30.4
 CATEGORIES=	www
 MASTER_SITES=	http://nginx.org/download/
 MASTER_SITES+=	LOCAL/osa
