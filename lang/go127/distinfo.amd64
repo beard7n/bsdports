@@ -1,0 +1,5 @@
+TIMESTAMP = 1796900917
+SHA256 (go1.27.5.src.tar.gz) = 72b8bac669666b1a72706f0703babf8936f316183afd4cdc479adb2a59b34779
+SIZE (go1.27.5.src.tar.gz) = 35216288
+SHA256 (go1.25.7.freebsd-amd64.tar.gz) = 055f9e138787dcafa81eb0314c8ff70c6dd0f6dba1e8a6957fef5d5efd1ab8fd
+SIZE (go1.25.7.freebsd-amd64.tar.gz) = 59501998
